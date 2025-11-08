@@ -71,7 +71,7 @@ public class ATM {
         if (currentUser.transfer(amount, recipient)) {
             System.out.println("Transfer successful, new balance: $" + currentUser.getAccountBalance());
         } else {
-            System.out.println("Insufficient funds");
+            System.out.println(" funds");
         }
 
     }
